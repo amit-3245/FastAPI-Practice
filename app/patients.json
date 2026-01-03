@@ -1,0 +1,17 @@
+{
+  "P001": {
+    "name": "Amit",
+    "age": 22,
+    "disease": "Fever"
+  },
+  "P002": {
+    "name": "Rahul",
+    "age": 25,
+    "disease": "Cold"
+  },
+  "P003": {
+    "name": "Neha",
+    "age": 21,
+    "disease": "Headache"
+  }
+}
